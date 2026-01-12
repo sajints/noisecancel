@@ -1,0 +1,12 @@
+fastapi==0.116.1
+python-multipart
+torch 
+torchaudio 
+deepfilternet 
+librosa 
+soundfile
+noisereduce
+pedalboard
+uvicorn
+pydub
+speechbrain

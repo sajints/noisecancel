@@ -1,0 +1,13 @@
+sentence_transformers==5.1.0
+langchain
+langchain-community
+langchain-chroma
+streamlit
+streamlit_chat
+transformers 
+torch 
+sentence-transformers
+pypdf
+tiktoken
+accelerate
+bitsandbytes
